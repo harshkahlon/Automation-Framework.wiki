@@ -1,7 +1,7 @@
 # Why Test Automation?
 ###  Test automation, as you know is to help speed up testing when it becomes expensive and time consuming. Automation can help when we test something repeatedly. Humans are prone to making mistakes while doing monotonous actions.
 
-# Why Automation Testing in Agile world
+# Why Automation Testing in essential in Agile?
 ### Faster tests — Continuous delivery requires speed and minimal delays. Automation produces results much more quickly than manual testing. Parallel automation also shortens the overall testing duration.
 ### More consistency — An effective CI/CD pipeline must have few variations or anomalies. Working hard to maintain process consistency ensures that expectations are met all the way downstream to the release.
 
