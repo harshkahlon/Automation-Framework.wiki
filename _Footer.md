@@ -8,3 +8,5 @@
 # What is the Page Object Model?
 ### The Page Object Model is a design pattern of testing, derived from the Object Oriented Programming concepts. The POM describes the web application into the number of web pages being used, and contains the elements as properties, and actions as methods. This offers you low maintenance on the tests developed.
 
+# Automation for CI/CD pipeline:
+### Automatically build, deploy, and test - After committing the development team’s code, the next step is the testing. Continuous integration (CI) tools should be integrated, so that with each commit a job is triggered with an API test, if one is required. Once successful, the next test suite of smoke/sanity UI tests should be executed on the committed branch.
