@@ -1,6 +1,10 @@
 # Why Test Automation?
-###  Test automation, as you know is to help speed up testing when it becomes monotonous and time consuming. Automation can help when we test something repeatedly. Humans are prone to making mistakes while doing monotonous actions.
+###  Test automation, as you know is to help speed up testing when it becomes expensive and time consuming. Automation can help when we test something repeatedly. Humans are prone to making mistakes while doing monotonous actions.
 
+# Why Automation Testing in Agile world
+### Faster tests — Continuous delivery requires speed and minimal delays. Automation produces results much more quickly than manual testing. Parallel automation also shortens the overall testing duration.
+### More consistency — An effective CI/CD pipeline must have few variations or anomalies. Working hard to maintain process consistency ensures that expectations are met all the way downstream to the release.
 
 # What is the Page Object Model?
 ### The Page Object Model is a design pattern of testing, derived from the Object Oriented Programming concepts. The POM describes the web application into the number of web pages being used, and contains the elements as properties, and actions as methods. This offers you low maintenance on the tests developed.
+
